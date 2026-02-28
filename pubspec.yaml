@@ -1,0 +1,29 @@
+name: flutter_payment_gateway
+description: Secure Payment Gateway using Google Pay & PhonePe
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter:
+    sdk: flutter
+  pay: ^1.0.8
+  http: ^1.1.0
+  url_launcher: ^6.2.5
+  sqflite: ^2.3.0
+  path: ^1.9.1
+  intl: ^0.20.0
+  path_provider: ^2.1.2
+  uuid: ^4.3.3
+  audioplayers: ^6.0.0
+  mobile_scanner: ^5.1.1
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/gpay.png
+    - assets/phonepe.png
+    - assets/splash.png
+    - assets/sounds/success.mp3
